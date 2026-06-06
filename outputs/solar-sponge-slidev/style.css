@@ -225,7 +225,8 @@
 
 .compact-value-grid span {
   max-width: none;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
+  line-height: 1.14;
 }
 
 .suburb-card {
@@ -579,91 +580,86 @@
 
 .flywheel {
   position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  gap: 1rem 2rem;
   width: 100%;
-  max-width: 720px;
-  height: 232px;
-  margin: 0.4rem auto 0;
+  max-width: 1080px;
+  margin: 1.2rem auto 0;
 }
 
 .flywheel::before {
   content: "";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 300px;
-  height: 184px;
-  transform: translate(-50%, -50%);
-  border: 3px dashed rgba(25, 122, 84, 0.28);
-  border-radius: 50%;
+  display: none;
 }
 
 .flywheel::after {
-  content: "\21BB";
-  position: absolute;
-  left: 50%;
-  top: calc(50% - 92px);
-  transform: translate(-50%, -50%);
-  color: var(--leaf);
-  font-size: 1.3rem;
-  font-weight: 800;
+  content: "";
+  display: none;
 }
 
 .fly-node,
 .center-node {
-  position: absolute;
+  position: relative;
   display: grid;
   place-items: center;
-  border-radius: 999px;
+  border-radius: var(--radius);
   background: #fffdf5;
   border: 1px solid rgba(25, 122, 84, 0.3);
   box-shadow: var(--shadow-soft);
   color: #274038;
   font-weight: 790;
-  font-size: 0.9rem;
+  font-size: 1rem;
   text-align: center;
+  z-index: 1;
 }
 
 .fly-node {
-  width: 148px;
-  min-height: 52px;
-  padding: 0.45rem 0.7rem;
-  line-height: 1.14;
-  transform: translate(-50%, -50%);
+  min-height: 88px;
+  padding: 1.1rem 0.7rem 0.8rem;
+  line-height: 1.12;
 }
 
 .fly-node::before {
   position: absolute;
-  top: -10px;
-  left: -10px;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
   display: grid;
   place-items: center;
-  width: 26px;
-  height: 26px;
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
   background: var(--solar);
   color: var(--ink);
-  font-size: 0.78rem;
+  box-shadow: 0 8px 20px rgba(245, 183, 46, 0.24);
+  font-size: 0.94rem;
   font-weight: 860;
 }
 
-.center-node {
-  left: 50%;
+.fly-node:not(.upgrade)::after {
+  content: "";
+  position: absolute;
+  right: -1.45rem;
   top: 50%;
-  transform: translate(-50%, -50%);
-  width: 176px;
-  min-height: 84px;
-  padding: 0.6rem 1rem;
+  transform: translateY(-50%);
+  width: 1.4rem;
+  height: 0.9rem;
   background: var(--leaf);
-  color: #fffaf0;
-  font-size: 0.98rem;
-  box-shadow: 0 16px 40px rgba(25, 122, 84, 0.28);
+  clip-path: polygon(0 34%, 68% 34%, 68% 0, 100% 50%, 68% 100%, 68% 66%, 0 66%);
+  z-index: 2;
 }
 
-.surplus { left: 50%; top: 13%; }
-.load    { left: 85%; top: 41%; }
-.verify  { left: 70%; top: 83%; }
-.balance { left: 30%; top: 83%; }
-.upgrade { left: 15%; top: 41%; }
+.center-node {
+  grid-column: 2 / span 3;
+  min-height: 72px;
+  padding: 0.65rem 1rem;
+  background: var(--leaf);
+  color: #fffaf0;
+  font-size: 1.08rem;
+  box-shadow: 0 16px 40px rgba(25, 122, 84, 0.28);
+}
 
 .surplus::before { content: "1"; }
 .load::before    { content: "2"; }
