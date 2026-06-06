@@ -20,6 +20,8 @@ bun install
 bun run dev
 ```
 
+Open `http://localhost:3030/presenter/1` for native Slidev presenter mode with notes.
+
 ## Export
 
 PDF export usually needs Playwright browsers available:

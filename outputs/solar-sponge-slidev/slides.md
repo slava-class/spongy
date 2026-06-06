@@ -39,9 +39,9 @@ layout: cover
   </div>
 </div>
 
-::notes::
+<!--
 Solar Sponge is Australia's home battery flywheel. Before we switch solar off, let's ask Australia's homes what they can do, then help them become the storage the grid needs. It does not just manage batteries. It helps households earn their way toward them by soaking up surplus solar with useful loads today.
-::
+-->
 
 ---
 layout: default
@@ -67,9 +67,9 @@ layout: default
   </div>
 </section>
 
-::notes::
+<!--
 Australia increasingly has clean energy arriving when households are not ready to use it. That creates curtailment, negative-price pressure, local network stress, and evening peaks. Solar Sponge moves useful demand like water heating, mobility, comfort, pool filtration and battery charging into the cleanest window.
-::
+-->
 
 ---
 layout: default
@@ -94,9 +94,9 @@ layout: default
   </div>
 </div>
 
-::notes::
+<!--
 This is the answer to the VPP objection. We are not only dispatching existing batteries. We start before the battery by building useful flexibility, proving value, and funding the next household upgrade.
-::
+-->
 
 ---
 layout: default
@@ -127,9 +127,9 @@ layout: default
   </div>
 </section>
 
-::notes::
+<!--
 Customers do not manage daily energy decisions. They set outcomes once: EV ready by 7am, hot water ready, comfort range, pool filtered, battery reserve and never-touch devices. Spongy prompts for manual loads, runs standing opt-ins for approved safe loads, and respects exclusions.
-::
+-->
 
 ---
 layout: default
@@ -149,9 +149,9 @@ layout: default
   </div>
 </section>
 
-::notes::
+<!--
 The Home Kit is a managed control layer, not a gadget bundle. Smart plugs are only for safe plug-in loads. EV charging, hot water, switchboards, pool pumps, fixed HVAC, batteries, inverters and hardwired loads use certified API, electrician or partner-installed paths.
-::
+-->
 
 ---
 layout: default
@@ -171,9 +171,9 @@ layout: default
 
 <div class="bottom-line">Storage Balance grows the next layer of distributed storage.</div>
 
-::notes::
+<!--
 Storage Balance is locked, non-transferable, and pointed at real energy upgrades. More flexible homes can absorb more surplus, which earns more upgrade capacity. This is the household battery-building engine.
-::
+-->
 
 ---
 layout: default
@@ -194,13 +194,13 @@ layout: default
   </div>
 </section>
 
-::notes::
+<!--
 DNSP stands for Distribution Network Service Provider: the local poles-and-wires company. NSW examples include Ausgrid, Endeavour Energy and Essential Energy.
 
 The DNSP is not just a funder. It identifies high-solar constraint zones, sends or validates local solar-spill event signals, proves local network value, and can co-fund pilots as a cheaper alternative to network upgrades. The retailer handles customer acquisition, billing, rewards, tariffs and the household relationship.
 
 NSW is the best first beachhead because it combines a large household market, large solar-suburb footprint, NEM participation, NSW VPP incentives, federal battery discount stacking where eligible, multiple DNSPs with constraint problems, and enough scale to feel nationally meaningful. SA proves solar-sponge behaviour is needed; WA shows program and VPP battery alignment.
-::
+-->
 
 ---
 layout: default
@@ -240,9 +240,9 @@ layout: default
   </div>
 </section>
 
-::notes::
+<!--
 This is the credible hackathon demo, not a fake production claim. The numbers are illustrative until validated against partner tariffs, meter data and device telemetry. The business value is simple: households lower bills and build storage, retailers get flexible demand, networks reduce constraint stress, installers get upgrade demand, and Solar Sponge earns from verified value plus managed hardware and service revenue.
-::
+-->
 
 ---
 layout: cover
@@ -261,6 +261,6 @@ layout: cover
   </div>
 </div>
 
-::notes::
+<!--
 Close with the partner ask: NSW pilot partners, retailer and DNSP data, hardware partners, installer network, and model validation support. The one-line close is: before we switch solar off, let's ask Australia's homes what they can do, then help them become the storage the grid needs.
-::
+-->
