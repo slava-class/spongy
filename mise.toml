@@ -1,0 +1,50 @@
+[settings]
+experimental = true
+
+[tasks.i]
+description = "Install project dependencies with Bun"
+run = "bun install"
+
+[tasks.dev]
+description = "Open Remotion Studio for frame-perfect deck authoring"
+run = "bun run dev"
+
+[tasks.player]
+description = "Run the live pitch-mode player"
+run = "bun run player"
+
+[tasks.render]
+description = "Render the Remotion deck to MP4"
+run = "bun run render"
+
+[tasks.still]
+description = "Render the Remotion cover frame"
+run = "bun run still"
+
+[tasks."render:solar"]
+description = "Render the Solar Sponge Remotion deck to MP4"
+run = "bun run render:solar"
+
+[tasks."still:solar"]
+description = "Render the Solar Sponge cover frame"
+run = "bun run still:solar"
+
+[tasks.test]
+description = "Run focused Bun tests"
+run = "bun run test"
+
+[tasks.typecheck]
+description = "Run TypeScript without emitting files"
+run = "bun run typecheck"
+
+[tasks.build]
+description = "Build the Vite pitch-mode app"
+run = "bun run build"
+
+[tasks.g]
+description = "Fast green gate for this Remotion project"
+run = [
+  { task = "typecheck" },
+  { task = "test" },
+  { task = "build" },
+]

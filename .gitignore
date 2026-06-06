@@ -1,0 +1,23 @@
+.DS_Store
+
+# Dependencies
+node_modules/
+outputs/solar-sponge-slidev/node_modules/
+
+# Build output and caches
+dist/
+.vite/
+.cache/
+coverage/
+
+# Remotion/Slidev generated exports
+outputs/*.mp4
+outputs/*.png
+outputs/*.pdf
+outputs/solar-sponge-slidev-shots/
+outputs/solar-sponge-slidev-shots-*/
+
+# Local/editor state
+*.log
+.env
+.env.*

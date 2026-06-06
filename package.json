@@ -1,0 +1,33 @@
+{
+  "name": "onion-balcony-remotion-deck",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/remotion-index.ts",
+    "player": "vite --host 0.0.0.0",
+    "render": "remotion render src/remotion-index.ts OnionBalconyDeck outputs/onion-balcony-deck.mp4",
+    "render:solar": "remotion render src/remotion-index.ts SolarSpongeDeck outputs/solar-sponge-hackathon-pitch.mp4",
+    "still": "remotion still src/remotion-index.ts OnionBalconyDeck outputs/onion-balcony-cover.png --frame=42",
+    "still:solar": "remotion still src/remotion-index.ts SolarSpongeDeck outputs/solar-sponge-cover.png --frame=72",
+    "build": "vite build",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "check": "bun run typecheck && bun run test && bun run build"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.472",
+    "@remotion/player": "4.0.472",
+    "lucide-react": "0.555.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.472"
+  },
+  "devDependencies": {
+    "@types/bun": "1.3.4",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "typescript": "6.0.3",
+    "vite": "8.0.16"
+  }
+}
